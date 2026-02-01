@@ -1,0 +1,7 @@
+2026-02-01 17:15:39,001 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2026-02-01 17:15:39,094 - db_helper - INFO - fetch_expenses_for_date called with 9999-08-15
+2026-02-01 17:15:39,098 - db_helper - INFO - fetch_expense_summary called with start: 2099-01-01 end: 2099-12-31
+2026-02-01 17:16:03,596 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2026-02-01 17:17:13,582 - db_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2026-02-01 17:17:13,613 - db_helper - INFO - fetch_expenses_for_date called with 9999-08-15
+2026-02-01 17:17:13,619 - db_helper - INFO - fetch_expense_summary called with start: 2099-01-01 end: 2099-12-31
